@@ -3,7 +3,7 @@
  "package": "fixtures",
  "version": "1.0.0",
  "title": "مكتبة fixtures للغة APL",
- "description": "مكتبة fixtures للغة APL. كلمات عربية للغة APL تلف حزمة fixtures.",
+ "description": "حالات قابلة لإعادة الاستخدام في الاختبارات بأسماء عربية: استخدام الحالات ومعالجة أخطاء الإعداد.",
  "entry": "fixtures_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
